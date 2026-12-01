@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b82d4">
+  <title>Notes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Front page: list of all notes -->
+  <main id="list-view">
+    <header><h1>Notes</h1></header>
+    <ul id="notes" aria-live="polite"></ul>
+    <p id="empty" hidden>No notes yet. Tap + to create one.</p>
+    <button id="add" class="fab" aria-label="New note">+</button>
+  </main>
+
+  <!-- Editor page -->
+  <section id="edit-view" hidden>
+    <header>
+      <button id="back" aria-label="Back">&larr;</button>
+      <h1 id="edit-heading">Note</h1>
+      <button id="delete" class="danger">Delete</button>
+    </header>
+    <input id="title" type="text" placeholder="Title" maxlength="200" autocomplete="off">
+    <textarea id="body" placeholder="Write your note..."></textarea>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
